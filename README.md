@@ -72,7 +72,7 @@ Blockdaemon is an institutional blockchain infrastructure company founded in 201
 
 Everything profiled for Blockdaemon is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/blockdaemon/](https://apis.io/providers/blockdaemon/)** — or go straight to one of the APIs or properties below.
 
-### APIs (72)
+### APIs (71)
 
 - [Blockdaemon Data API](https://apis.io/apis/blockdaemon/blockdaemon-data-api/) — Unified, multi-chain REST data API (formerly Ubiquity) providing fully indexed blockchain data across 50+ networks. Lookup blocks by number or hash, fetch…
 - [Blockdaemon RPC API](https://apis.io/apis/blockdaemon/blockdaemon-rpc-api/) — Production-ready shared and dedicated JSON-RPC and REST node endpoints across 50+ protocols including Bitcoin, Ethereum, Solana, Polygon, Arbitrum,…
@@ -81,7 +81,7 @@ Everything profiled for Blockdaemon is published on APIs.io rather than in this 
 - [Blockdaemon DeFi API](https://apis.io/apis/blockdaemon/blockdaemon-defi-api/) — Single REST interface (formerly Expand Network) into multiple DeFi protocols — DEX swaps and aggregation across 200+ DEXs, cross-chain bridge swaps and…
 - [Blockdaemon Token Pricing API](https://apis.io/apis/blockdaemon/blockdaemon-token-pricing-api/) — Token metadata, tag, and pricing API — name, symbol, decimals, logo URI, and category tags (e.g., stablecoins) with token quote pricing for display,…
 - [Blockdaemon Chain Watch Events API](https://apis.io/apis/blockdaemon/blockdaemon-events-api/) — Real-time push-based on-chain event streaming for institutional wallets and finance systems. Configure Targets (webhook/Kafka/WebSocket), Rules, Variables,…
-- [Blockdaemon Management API](https://apis.io/apis/blockdaemon/blockdaemon-management-api/) — Programmatic access to current period Compute Unit usage, request usage, and organization audit logs. Powers usage dashboards, FinOps reporting, and quota…
+- [Blockdaemon Management API](https://apis.io/apis/blockdaemon/blockdaemon-management-api/) — Management APIs
 - [Blockdaemon Wallet Transact API](https://apis.io/apis/blockdaemon/blockdaemon-wallet-transact-api/) — A wallet-application toolbox for scaling wallet operations on top of indexed multi-chain infrastructure. Combines balance lookups, transaction construction,…
 - [Blockdaemon Builder Vault TSM](https://apis.io/apis/blockdaemon/blockdaemon-builder-vault-tsm/) — Threshold Signature Scheme (TSM) MPC wallet platform for builders. Customizable, deployable on-premises or in cloud, with EVM Web3 provider, Kubernetes Helm…
 - [Blockdaemon Institutional Vault](https://apis.io/apis/blockdaemon/blockdaemon-institutional-vault/) — Self-hosted MPC wallet for institutional hot, warm, and cold storage with granular governance, transaction policies, role-based approvals, and an Automated…
@@ -115,7 +115,6 @@ Everything profiled for Blockdaemon is published on APIs.io rather than in this 
 - [Blockdaemon Health API](https://apis.io/apis/blockdaemon/blockdaemon-health-api/) — Health check operations
 - [Blockdaemon Lendborrow API](https://apis.io/apis/blockdaemon/blockdaemon-lendborrow-api/) — API endpoints for operations related to lending and borrowing
 - [Blockdaemon Liquidstaking API](https://apis.io/apis/blockdaemon/blockdaemon-liquidstaking-api/) — The liquidstaking API from Blockdaemon — 20 operation(s) for liquidstaking.
-- [Blockdaemon Management API](https://apis.io/apis/blockdaemon/blockdaemon-management-api/) — Management APIs
 - [Blockdaemon Metrics API](https://apis.io/apis/blockdaemon/blockdaemon-metrics-api/) — System metrics operations
 - [Blockdaemon Native API](https://apis.io/apis/blockdaemon/blockdaemon-native-api/) — The Native API from Blockdaemon — 1 operation(s) for native.
 - [Blockdaemon NEAR API](https://apis.io/apis/blockdaemon/blockdaemon-near-api/) — Near endpoints
@@ -150,6 +149,12 @@ Everything profiled for Blockdaemon is published on APIs.io rather than in this 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Blockdaemon Webhooks](https://apis.io/asyncapis/blockdaemon/blockdaemon-webhooks/)
 
 #### MCP servers (1)
 
@@ -254,7 +259,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.blockdaemon.com/)
 - [Documentation](https://docs.blockdaemon.com)
 - [Getting started](https://docs.blockdaemon.com/docs/quick-start-blockdaemon-api-suite)
+- [API reference](https://docs.blockdaemon.com/reference)
 - [Support](https://www.blockdaemon.com/support)
+- [Changelog](https://docs.blockdaemon.com/changelog)
 - [Blog](https://www.blockdaemon.com/blog)
 - [Compliance](https://www.blockdaemon.com/security)
 - [Terms of service](https://www.blockdaemon.com/legal/terms-of-service)
@@ -264,18 +271,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 55.0** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 56.7** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.4 |
-| Contract quality | 68.2 |
+| Discoverability | 82.1 |
+| Contract quality | 75.1 |
 | Contract governance | 31.8 |
-| Operational transparency | 43.4 |
-| Developer ergonomics | 52.4 |
-| Access clarity | 52.6 |
+| Operational transparency | 42.9 |
+| Developer ergonomics | 57.1 |
+| Access clarity | 42.6 |
 
-**Agent readiness 44.8** — agent-native
+**Agent readiness 46.6** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -288,18 +295,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | yes |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 26.8** — Payments
 
